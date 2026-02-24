@@ -1,0 +1,98 @@
+/**
+ * Static page styles - About, Careers, Press, Help, Contact, FAQs, Privacy, Terms, Cookies
+ */
+
+.page-section {
+  margin-bottom: 2.5rem;
+}
+
+.page-section:last-child {
+  margin-bottom: 0;
+}
+
+.page-section h2 {
+  margin-bottom: 1rem;
+}
+
+.page-section p {
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+}
+
+.page-section p:last-child {
+  margin-bottom: 0;
+}
+
+.page-section ul {
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+/* Form elements on Contact page */
+.page-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.page-form input,
+.page-form textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(47, 47, 47, 0.8);
+  color: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.page-form input:focus,
+.page-form textarea:focus {
+  outline: none;
+  border-color: #e50914;
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.2);
+}
+
+.page-form input::placeholder,
+.page-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* FAQ accordion */
+.faq-item {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.faq-item button {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.faq-item button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.faq-item-content {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Job cards on Careers */
+.job-card {
+  transition: border-color 0.2s, transform 0.1s;
+}
+
+.job-card:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+}

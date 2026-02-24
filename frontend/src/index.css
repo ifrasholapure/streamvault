@@ -1,0 +1,168 @@
+@import './styles/images.css';
+@import './styles/navbar.css';
+@import './styles/footer.css';
+@import './styles/pages.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #141414;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Hide scrollbar for carousels */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  @apply bg-black/40 backdrop-blur-md border border-white/10;
+}
+
+/* Skeleton loader */
+.skeleton {
+  @apply animate-pulse bg-gray-700 rounded;
+}
+
+
+
+
+/* =========================
+   SECTION STYLING
+========================= */
+
+.glass-section {
+  padding: 40px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.glass-section:hover {
+  transform: translateY(-6px);
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #e50914, #ff4d4d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-text {
+  color: #d1d5db;
+  line-height: 1.7;
+}
+
+/* =========================
+   FEATURES GRID
+========================= */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: transform 0.3s ease, background 0.3s ease;
+  color: #f3f4f6;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+  background: rgba(229, 9, 20, 0.15);
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.faq-card {
+  padding: 24px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faq-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.3);
+}
+
+.faq-card h3 {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.faq-card p {
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+/* =========================
+   CONTACT BUTTON
+========================= */
+
+.contact-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(90deg, #e50914, #ff1f1f);
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.4);
+}

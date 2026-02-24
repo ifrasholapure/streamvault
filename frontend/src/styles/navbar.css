@@ -1,0 +1,112 @@
+/**
+ * Navbar styles - Improved Netflix Style
+ */
+
+/* =========================
+   NAVBAR BASE
+========================= */
+.navbar {
+  width: 100%;
+  transition: background-color 0.3s ease, padding 0.3s ease;
+  will-change: background-color, padding;
+}
+
+/* =========================
+   SCROLLED EFFECT
+========================= */
+.navbar--scrolled {
+  background: rgba(20, 20, 20, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================
+   LOGO
+========================= */
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.navbar__logo:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+.navbar__link {
+  position: relative;
+  color: white;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.navbar__link:hover {
+  color: #e5e5e5;
+}
+
+/* Underline Animation */
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background: #e50914;
+  transition: width 0.25s ease;
+}
+
+.navbar__link:hover::after,
+.navbar__link--active::after {
+  width: 100%;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+.navbar__dropdown {
+  background: rgba(24, 24, 24, 0.98);
+  backdrop-filter: blur(12px);
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+
+/* =========================
+   AVATAR
+========================= */
+.navbar__avatar {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.navbar__avatar:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.6);
+}
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+.navbar__btn-primary {
+  background-color: #e50914;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.navbar__btn-primary:hover {
+  background-color: #f40612;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(229, 9, 20, 0.4);
+}
+
+.navbar__btn-primary:active {
+  transform: translateY(0);
+  box-shadow: none;
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="romanceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a0a1a"/>
+      <stop offset="100%" style="stop-color:#0d0d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#romanceBg)"/>
+  <polygon points="200,200 200,400 320,300" fill="#c41e3a" opacity="0.5"/>
+  <text x="200" y="500" font-family="Arial, sans-serif" font-size="24" fill="#fff" text-anchor="middle">ROMANCE</text>
+</svg>

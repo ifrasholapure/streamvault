@@ -1,0 +1,96 @@
+/* =============================== */
+/* Terms Premium Glass Card */
+/* =============================== */
+
+.terms-card {
+  margin-bottom: 3rem;
+  padding: 2.3rem;
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.4),
+    inset 0 0 20px rgba(255, 255, 255, 0.02);
+
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Animated gradient border effect */
+.terms-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #e50914, transparent, #e50914);
+  background-size: 300% 300%;
+  animation: borderMove 6s linear infinite;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+}
+
+@keyframes borderMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+/* Hover lift + glow */
+.terms-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow:
+    0 20px 60px rgba(229, 9, 20, 0.25),
+    0 0 30px rgba(229, 9, 20, 0.2);
+}
+
+/* =============================== */
+/* Title Styling */
+/* =============================== */
+
+.terms-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+/* Animated underline */
+.terms-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(to right, #e50914, #ff3c3c);
+  transition: width 0.4s ease;
+}
+
+.terms-card:hover .terms-title::after {
+  width: 100%;
+}
+
+/* =============================== */
+/* Text Styling */
+/* =============================== */
+
+.terms-text {
+  color: #e5e7eb;
+  line-height: 1.8;
+  font-size: 0.97rem;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease;
+}
+
+.terms-card:hover .terms-text {
+  color: #ffffff;
+}

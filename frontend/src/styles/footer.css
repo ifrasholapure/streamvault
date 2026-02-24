@@ -1,0 +1,42 @@
+/**
+ * Footer styles
+ */
+
+.footer {
+  background: linear-gradient(180deg, #0d0d0d 0%, #141414 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer__section-title {
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.footer__link {
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.footer__link:hover {
+  color: #fff;
+  transform: translateX(4px);
+}
+
+.footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.footer__social-link:hover {
+  background: rgba(229, 9, 20, 0.3);
+  transform: scale(1.1);
+}
+
+.footer__copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
