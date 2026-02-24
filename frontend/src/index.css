@@ -1,11 +1,23 @@
+/* =========================
+   IMPORTS (Must be at top)
+========================= */
+
 @import './styles/images.css';
 @import './styles/navbar.css';
 @import './styles/footer.css';
 @import './styles/pages.css';
 
+/* =========================
+   TAILWIND
+========================= */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* =========================
+   BASE RESET
+========================= */
 
 * {
   margin: 0;
@@ -20,7 +32,10 @@ body {
   overflow-x: hidden;
 }
 
-/* Custom scrollbar */
+/* =========================
+   SCROLLBAR
+========================= */
+
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -39,7 +54,7 @@ body {
   background: #555;
 }
 
-/* Hide scrollbar for carousels */
+/* Hide scrollbar */
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -49,18 +64,23 @@ body {
   display: none;
 }
 
-/* Glassmorphism card */
-.glass-card {
-  @apply bg-black/40 backdrop-blur-md border border-white/10;
+/* =========================
+   TAILWIND CUSTOM COMPONENTS
+========================= */
+
+@layer components {
+
+  /* Glass card */
+  .glass-card {
+    @apply bg-black/40 backdrop-blur-md border border-white/10 rounded-xl;
+  }
+
+  /* Skeleton loader */
+  .skeleton {
+    @apply animate-pulse bg-gray-700 rounded;
+  }
+
 }
-
-/* Skeleton loader */
-.skeleton {
-  @apply animate-pulse bg-gray-700 rounded;
-}
-
-
-
 
 /* =========================
    SECTION STYLING
